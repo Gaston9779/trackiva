@@ -11,3 +11,21 @@ android/app/build/
 *.lock
 *.g.dart
 
+
+# IDE
+.idea/
+
+# Netlify local state
+.netlify/
+
+# Backups
+android_backup_v1/
+
+# Flutter/iOS generated
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+
+# Env
+.env
+*.env
